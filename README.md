@@ -1,5 +1,7 @@
 # LLM Security Scanner
 
+> **Not maintained since December 2026.** Do not rely on this for security decisions. On two public Python repositories, most findings were false alarms: `re.compile()` is reported as code execution, and every `json.dumps()` as a leaked system prompt. JavaScript files are read but not analysed. The code stays here as a reference for how a rule-based scanner is put together.
+
 > **Static analysis tool for detecting [OWASP LLM Top 10](https://owasp.org/www-project-top-10-for-llm-applications/) vulnerabilities in LLM-integrated applications.**
 
 [![CI](https://github.com/Siddharth-1001/llm-security-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/Siddharth-1001/llm-security-scanner/actions)
