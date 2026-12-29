@@ -97,7 +97,7 @@ def format_sarif(result: ScanResult, base_path: Path | None = None) -> str:
                     "driver": {
                         "name": "llm-security-scanner",
                         "version": __version__,
-                        "informationUri": "https://github.com/llm-security-scanner/llm-security-scanner",
+                        "informationUri": "https://github.com/Siddharth-1001/llm-security-scanner",
                         "rules": list(seen_rules.values()),
                     }
                 },

@@ -13,7 +13,7 @@
 
 If you discover a security vulnerability in llm-security-scanner, please report it responsibly:
 
-1. **Email**: Send details to **security@llm-security-scanner.dev** (or open a [GitHub Security Advisory](https://github.com/llm-security-scanner/llm-security-scanner/security/advisories/new))
+1. **Email**: Send details to **security@llm-security-scanner.dev** (or open a [GitHub Security Advisory](https://github.com/Siddharth-1001/llm-security-scanner/security/advisories/new))
 2. **Include**:
    - Description of the vulnerability
    - Steps to reproduce
