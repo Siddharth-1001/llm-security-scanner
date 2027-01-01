@@ -2,7 +2,7 @@
 
 > **Static analysis tool for detecting [OWASP LLM Top 10](https://owasp.org/www-project-top-10-for-llm-applications/) vulnerabilities in LLM-integrated applications.**
 
-[![CI](https://github.com/Siddharth-1001/llm-security-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/Siddharth-1001/llm-security-scanner/actions)
+[![CI](https://github.com/siddharthbhalsod/llm-security-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/siddharthbhalsod/llm-security-scanner/actions)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://python.org)
 
@@ -26,13 +26,13 @@ As LLMs power 95% of software in 2026 — from code assistants to autonomous age
 This project is not published on PyPI. The `llm-security-scanner` package there is an unrelated project, so install from this repository:
 
 ```bash
-pip install "llm-security-scanner @ git+https://github.com/Siddharth-1001/llm-security-scanner.git"
+pip install "llm-security-scanner @ git+https://github.com/siddharthbhalsod/llm-security-scanner.git"
 ```
 
 Or with [uv](https://docs.astral.sh/uv/):
 
 ```bash
-uvx --from git+https://github.com/Siddharth-1001/llm-security-scanner.git llm-scan scan .
+uvx --from git+https://github.com/siddharthbhalsod/llm-security-scanner.git llm-scan scan .
 ```
 
 ### Requirements
@@ -123,7 +123,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Install scanner
-        run: pip install "llm-security-scanner @ git+https://github.com/Siddharth-1001/llm-security-scanner.git"
+        run: pip install "llm-security-scanner @ git+https://github.com/siddharthbhalsod/llm-security-scanner.git"
 
       - name: Run LLM security scan
         run: llm-scan scan . --format sarif --output llm-scan.sarif --fail-on high
