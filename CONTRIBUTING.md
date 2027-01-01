@@ -11,7 +11,7 @@ This project follows the [Contributor Covenant Code of Conduct v2.1](https://www
 ### Development Environment Setup
 
 ```bash
-git clone https://github.com/Siddharth-1001/llm-security-scanner.git
+git clone https://github.com/siddharthbhalsod/llm-security-scanner.git
 cd llm-security-scanner
 
 python -m venv .venv
